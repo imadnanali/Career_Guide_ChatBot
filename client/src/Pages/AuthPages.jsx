@@ -53,7 +53,7 @@ function AuthPages() {
     };
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-4">
+        <div className="min-h-screen bg-linear-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-4">
             <div className="bg-white rounded-2xl shadow-xl w-full max-w-md p-8">
                 <div className="text-center mb-8">
                     <h1 className="text-3xl font-bold text-gray-800 mb-2">
@@ -89,7 +89,7 @@ function AuthPages() {
                                     name="classes"
                                     value={formData.classes}
                                     onChange={handleChange}
-                                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+                                    className="w-full cursor-pointer px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
                                     required
                                 >
                                     <option value="">Select your class</option>
@@ -141,7 +141,7 @@ function AuthPages() {
                     <button
                         type="submit"
                         disabled={loading}
-                        className="w-full bg-indigo-600 text-white py-2 rounded-lg font-medium hover:bg-indigo-700 transition-colors disabled:bg-indigo-400"
+                        className="w-full bg-indigo-600 cursor-pointer text-white py-2 rounded-lg font-medium hover:bg-indigo-700 transition-colors disabled:bg-indigo-400"
                     >
                         {loading ? "Processing..." : isLogin ? "Login" : "Sign Up"}
                     </button>
@@ -159,7 +159,7 @@ function AuthPages() {
                                 interest: ""
                             });
                         }}
-                        className="text-indigo-600 hover:text-indigo-700 font-medium"
+                        className="text-indigo-600 cursor-pointer hover:text-indigo-700 font-medium"
                     >
                         {isLogin
                             ? "Don't have an account? Sign Up"

@@ -65,7 +65,7 @@ function LandingPage() {
                         </div>
                         <button
                             onClick={logout}
-                            className="px-4 py-2 bg-red-500 text-white rounded-lg hover:bg-red-600 transition-colors"
+                            className="px-4 py-2 bg-red-500 cursor-pointer text-white rounded-lg hover:bg-red-600 transition-colors"
                         >
                             Logout
                         </button>
@@ -122,7 +122,7 @@ function LandingPage() {
                             <button
                                 key={item.id}
                                 onClick={() => handlePromptClick(item.prompt)}
-                                className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1 text-left"
+                                className="bg-white p-6 cursor-pointer rounded-xl shadow-md hover:shadow-xl transition-all transform hover:-translate-y-1 text-left"
                             >
                                 <div className="text-4xl mb-3">{item.icon}</div>
                                 <h4 className="text-lg font-semibold text-gray-900 mb-2">
@@ -146,13 +146,13 @@ function LandingPage() {
                         conversation with our AI Career Counselor!
                     </p>
                     <div className="flex justify-center space-x-4">
-                        <div className="bg-white/20 backdrop-blur px-6 py-3 rounded-lg">
+                        <div className="bg-white/20 cursor-pointer backdrop-blur px-6 py-3 rounded-lg">
                             <p className="font-semibold">24/7 Available</p>
                         </div>
-                        <div className="bg-white/20 backdrop-blur px-6 py-3 rounded-lg">
+                        <div className="bg-white/20 cursor-pointer backdrop-blur px-6 py-3 rounded-lg">
                             <p className="font-semibold">Career Focused</p>
                         </div>
-                        <div className="bg-white/20 backdrop-blur px-6 py-3 rounded-lg">
+                        <div className="bg-white/20 cursor-pointer backdrop-blur px-6 py-3 rounded-lg">
                             <p className="font-semibold">Personalized</p>
                         </div>
                     </div>

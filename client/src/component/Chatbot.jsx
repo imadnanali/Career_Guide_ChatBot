@@ -101,7 +101,7 @@ function Chatbot({ initialPrompt = null, isOpenFromParent = false, onClose }) {
             {!isOpen && (
                 <button
                     onClick={() => setIsOpen(true)}
-                    className="fixed bottom-6 right-6 bg-indigo-600 text-white p-4 rounded-full shadow-lg hover:bg-indigo-700 transition-all hover:scale-110 z-50"
+                    className="fixed bottom-6 right-6 cursor-pointer bg-indigo-600 text-white p-4 rounded-full shadow-lg hover:bg-indigo-700 transition-all hover:scale-110 z-50"
                 >
                     <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -133,7 +133,7 @@ function Chatbot({ initialPrompt = null, isOpenFromParent = false, onClose }) {
                         </div>
                         <button
                             onClick={handleClose}
-                            className="hover:bg-indigo-700 p-1 rounded transition-colors"
+                            className="hover:bg-indigo-700 cursor-pointer p-1 rounded transition-colors"
                         >
                             <svg
                                 xmlns="http://www.w3.org/2000/svg"
